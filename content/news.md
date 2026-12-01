@@ -1,6 +1,6 @@
 ---
 title: "News"
-date: 2021-02-19T16:05:25+01:00
+draft: true
 ---
 
 <style>
@@ -48,14 +48,15 @@ date: 2021-02-19T16:05:25+01:00
     }
 </style>
 
+<!-- Copy this block for every announcement, newest first. -->
 <div class="news">
     <div class="announce">
-        <a href="/news/board-vacancies"><img src="/images/news/board-vacancies.jpg" alt="Foto of buildings in Luxembourg, covered in snow"></a>
         <div class="content">
-            <h3>APPLY FOR THE BOARD!</h3>
+            <h3>CHR[YEAR] will take place in [LOCATION]</h3>
             <p>
-Looking to make an impact in Computational Humanities? The Society of Computational Humanities Research (SCHR) is recruiting an Early Career Representative and a Proceedings Officer to join its board. These volunteer roles are perfect opportunities to shape the field and support its growing community. Apply by 21 February 2025! ...
+                The [NUMBER] edition of the Computational Humanities Research conference will take place on [DATE].
             </p>
-            <a class="link-button" href="/news/board-vacancies" aria-label="Press to read about the two vacancies in the CHR boardg">Read More</a>
+            <a class="link-button" href="/about/" aria-label="Read more about CHR[YEAR]">Read More</a>
         </div>
     </div>
+</div>

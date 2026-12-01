@@ -1,57 +1,64 @@
-baseURL = "http://[YEAR].computational-humanities-research/"
-languageCode = "en-us"
+# Replace YEAR (here without brackets: brackets are not valid in a URL).
+baseURL = "https://YEAR.computational-humanities-research.org/"
 defaultContentLanguage = "en"
 title = "Computational Humanities Research [YEAR]"
 theme = "chr"
 publishDir = "docs"
+disableKinds = ["taxonomy", "term"]
 
 [params]
-  customCSS = ["css/custom.css"]
   short = "CHR[YEAR]"
+  year = "[YEAR]"
 
+  # House style: the only place to change the colours of the site.
+  # color1 is used for links, buttons and headings, so it needs to be
+  # readable on white. color2 is the second colour of the gradients.
+  color1 = "#751543"
+  color2 = "#0b2544"
+
+  # Optional image behind the title on the homepage. Put the file in
+  # themes/chr/static/images/ and use e.g. "/images/hero.svg".
+  heroImage = ""
+
+# Optional logos of the organisers, shown in the footer. Repeat per logo.
+# [[params.logos]]
+#   name = "[HOST]"
+#   url = "[URL]"
+#   image = "/images/[FILE]"
+
+# A menu item is only shown when its page exists and is not a draft, so there
+# is no need to comment items out.
 [menu]
 
   [[menu.main]]
-     identifier = "cfp"
-     name = "CfP"
-     url = "/cfp"
-     weight = -2000
+    identifier = "cfp"
+    name = "CfP"
+    url = "/cfp/"
+    weight = -2000
 
-   [[menu.main]]
-     identifier = "news"
-     name = "News"
-     url = "/news"
-     weight = -1850
-
-   # [[menu.main]]
-     # identifier = "venue"
-     # name = "Venue"
-     # url = "/venue"
-     # weight = -1750
-
-  # [[menu.main]]
-     # identifier = "programme"
-     # name = "Programme"
-     # url = "/programme"
-     # weight = -1500
-    
   [[menu.main]]
-      identifier = "about"
-      name = "About"
-      url = "/about"
-      weight = -1000
+    identifier = "news"
+    name = "News"
+    url = "/news/"
+    weight = -1850
 
-   # [[menu.main]]
-     # identifier = "CHR2025"
-     # name = "CHR2025"
-     # url = "/hosting"
-     # weight = -500
+  [[menu.main]]
+    identifier = "venue"
+    name = "Venue"
+    url = "/venue/"
+    weight = -1750
 
-    # [[menu.main]]
-      # identifier = "journal"
-      # name = "Journal" 
-      # url = "/journal"
-      # weight = -100 
+  [[menu.main]]
+    identifier = "programme"
+    name = "Programme"
+    url = "/programme/"
+    weight = -1500
+
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = -1000
 
 [markup.goldmark.renderer]
 unsafe = true

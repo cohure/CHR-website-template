@@ -3,23 +3,25 @@
     <a href="/" class="brand-logo">{{ .Site.Params.short }}</a>
     <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
     <ul id="nav-mobile" class="right hide-on-med-and-down">
-      {{ $currentPage := . }}
       {{ range .Site.Menus.main }}
+  {{ if partial "page-exists.html" .URL }}
       <li>
         <a href="{{.URL}}">{{ .Name }}</a>
       </li>
-      {{end}}
+      {{ end }}
+  {{ end }}
     </ul>
   </div>
 </nav>
 
 <ul class="sidenav transparent z-depth-0" id="mobile-demo">
-  {{ $currentPage := . }}
   {{ range .Site.Menus.main }}
+  {{ if partial "page-exists.html" .URL }}
 <li>
   <a href="{{.URL}}" class="white-text">{{ .Name }}</a>
 </li>
-{{end}}
+{{ end }}
+  {{ end }}
 </ul>
 
 <script>

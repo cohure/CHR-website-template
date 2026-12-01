@@ -1,0 +1,10 @@
+{{- /* True for external URLs, and for pages that exist and are not a draft (unless drafts are built). */ -}}
+{{- $exists := true -}}
+{{- if hasPrefix . "/" -}}
+  {{- $exists = false -}}
+  {{- with site.GetPage (strings.TrimSuffix "/" .) -}}
+    {{- /* GetPage also finds the _index.md of a section when it is a draft, site.Pages does not */ -}}
+    {{- $exists = gt (len (where site.Pages "Path" .Path)) 0 -}}
+  {{- end -}}
+{{- end -}}
+{{- return $exists -}}
