@@ -2,38 +2,27 @@
   <div class="container">
     <div class="row center valign-wrapper">
       <div class="col s12" style="color:black; text-transform: none;">
-        Follow us on: 
-        <a href="https://www.linkedin.com/company/computational-humanities-research"><img src="/images/linkedin.svg" alt="linkedin"></a> 
-        <a href="https://twitter.com/CompHumResearch"><img src="/images/twitter-x.svg" alt="twitter-x"></a> 
-        <a href="https://bsky.app/profile/comphumresearch.bsky.social"><img src="/images/bluesky.svg" alt="bluesky"></a> 
-      </div>    
-    </div>
-  </div>
-  <!-- ADD OWN LOGOS
-  <div class="container">
-    <div class="row center valign-wrapper">
-      <div class="col s4">
-        <a href="https://chc.au.dk/" aria-label="Visit Center For Humanities' homepage">
-          <img class="organization-logo" width="50%" src="/images/csm_CHC.png" alt = "Center For Humanities Computing"/>
-        </a>
-      </div>
-      <div class="col s4">
-        <a href="https://dighumlab.org/" aria-label="Visit DigHumLab's homepage">
-          <img class="organization-logo" width="30%" src="/images/DigHumLab.png" alt = "DIGHUMLAB"/>
-        </a>
-      </div>      
-      <div class="col s4">
-        <a href="https://international.au.dk/" aria-label="Visit Aarhus University's homepage">
-          <img class="organization-logo" width="50%" src="/images/Aarhus_University_logo.svg.png" alt="Aarhus University" />
-        </a>
+        Follow us on:
+        <a href="https://www.linkedin.com/company/computational-humanities-research"><img src="/images/linkedin.svg" alt="linkedin"></a>
+        <a href="https://bsky.app/profile/comphumresearch.bsky.social"><img src="/images/bluesky.svg" alt="bluesky"></a>
       </div>
     </div>
   </div>
-  -->
+  {{ with .Site.Params.logos }}
+  <div class="container footer-logos">
+    {{ range . }}
+    <a href="{{ .url }}"><img class="organization-logo" src="{{ .image | relURL }}" alt="{{ .name }}"></a>
+    {{ end }}
+  </div>
+  {{ end }}
   <div class="footer-copyright white">
-    <div class="container">
-      <a href="/code-of-conduct/" style="margin:auto; text-align:center; display:block;" >Code of conduct</a>
-      <p class="center-align">© [YEAR], Computational Humanities Research</p>
+    <div class="container" style="text-align: center">
+      <p style="margin: 0">
+        <a href="/code-of-conduct/">Code of conduct</a>
+        &nbsp;|&nbsp;
+        <a href="https://groups.google.com/u/0/g/chr-mailing">Sign up for our mailing list</a>
+      </p>
+      <p class="center-align">© {{ .Site.Params.year }}, Computational Humanities Research</p>
     </div>
   </div>
 </footer>
