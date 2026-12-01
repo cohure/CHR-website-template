@@ -8,7 +8,7 @@ The organisers of the Computational Humanities Research conference are committed
 
 This Code of Conduct applies to speakers, session chairs, organisers, volunteers, attendees, exhibitors, and anyone else participating in CHR[YEAR]. It covers all conference-related activities, including sessions, workshops, social events, digital communications, and any online elements that may be offered.
 
-Our approach is informed by the CHR[YEAR] [Equality, Diversity and Inclusion commitments](/edi/) and by [LINK: policies of the host].
+Our approach is informed by the CHR[YEAR] [Equality, Diversity and Inclusion commitments](/edi/) and by the [Equality, Diversity and Inclusion strategy]([URL]) and [Dignity at Work and Study]([URL]) framework of [HOST].
 
 ## Expected conduct
 
@@ -40,7 +40,7 @@ If you experience or witness behaviour that may breach this Code, you can:
 
 - speak to a member of the CHR[YEAR] response team during the conference;
 - email the local organisers at [local@computational-humanities-research.org](mailto:local@computational-humanities-research.org); or
-- use [LINK: reporting service of the host] to seek support or submit an anonymous report.
+- use the [reporting service of the host]([URL]) to seek support or submit an anonymous report.
 
 The CHR[YEAR] response team will include the CHR Diversity and Inclusion Officer and a designated member of the local organising committee. Their names and direct contact details, together with details of any dedicated anonymous CHR reporting route, will be published before the conference.
 

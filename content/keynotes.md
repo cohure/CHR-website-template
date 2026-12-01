@@ -3,20 +3,26 @@ title: "Keynote Speakers"
 draft: true
 ---
 
-We are delighted to announce the keynote speakers for **Computational Humanities Research [YEAR] (CHR[YEAR])**.
+We are delighted to announce the first keynote speakers for **Computational Humanities Research [YEAR] (CHR[YEAR])**.
 
-## [NAME]
+The keynote programme reflects CHR's commitment to bringing together internationally recognised researchers whose work advances computational approaches to the humanities while fostering dialogue across disciplines. Further keynote speakers and lecture details will be announced in due course.
+
+## [[NAME]]([URL])
+
+**[AFFILIATION]**
+
+[BIOGRAPHY]
+
+## [[NAME]]([URL])
 
 **[AFFILIATION]**
 
 [BIOGRAPHY]
 
-**[TITLE OF THE KEYNOTE]**
+---
 
-[ABSTRACT]
+### More announcements coming soon
 
-## [NAME]
+Additional keynote speakers, lecture titles, abstracts, and programme information will be announced over the coming months.
 
-**[AFFILIATION]**
-
-[BIOGRAPHY]
+To stay informed, follow CHR on social media or check back regularly for updates.

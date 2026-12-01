@@ -4,7 +4,7 @@ description: "Application deadline: [DATE: bursary deadline]"
 draft: true
 ---
 
-[SPONSOR] will offer **[NUMBER OF] bursaries of [AMOUNT] each** to support early-career researchers with limited financial resources or in precarious working positions who wish to present at CHR[YEAR].
+[SPONSOR] will offer **[NUMBER OF] bursaries of [AMOUNT] each** to support early-career researchers with limited financial resources or in precarious working positions who wish to present at CHR[YEAR] in [LOCATION].
 
 ## Call for Applications
 

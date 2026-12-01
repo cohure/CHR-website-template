@@ -13,12 +13,13 @@ disableKinds = ["taxonomy", "term"]
   # House style: the only place to change the colours of the site.
   # color1 is used for links, buttons and headings, so it needs to be
   # readable on white. color2 is the second colour of the gradients.
-  color1 = "#751543"
-  color2 = "#0b2544"
+  color1 = "#60207f"
+  color2 = "#dcda07"
 
-  # Optional image behind the title on the homepage. Put the file in
-  # themes/chr/static/images/ and use e.g. "/images/hero.svg".
-  heroImage = ""
+  # Line drawing behind the title on the homepage, shown in the two colours.
+  # Replace the file, or put another one in themes/chr/static/images/. It has
+  # to be an SVG or PNG with a transparent background.
+  heroImage = "/images/hero.svg"
 
 # Optional logos of the organisers, shown in the footer. Repeat per logo.
 # [[params.logos]]
@@ -55,9 +56,9 @@ disableKinds = ["taxonomy", "term"]
     weight = -1500
 
   [[menu.main]]
-    identifier = "about"
-    name = "About"
-    url = "/about/"
+    identifier = "people"
+    name = "People"
+    url = "/people/"
     weight = -1000
 
 [markup.goldmark.renderer]

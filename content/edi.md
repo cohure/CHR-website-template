@@ -20,7 +20,7 @@ We aim to:
 
 During registration, participants will be invited to tell us confidentially about access, dietary, religious, caring, or other requirements that may affect their participation. Providing this information will be optional. We will work with participants and [HOST] to make reasonable arrangements wherever possible.
 
-Examples may include step-free access, accessible seating, hearing or visual support, alternative formats, dietary requirements, or access to a quiet or private space. Please see our [Accessibility page](/venue/accessibility/) for building, route, and room information.
+Examples may include step-free access, accessible seating, hearing or visual support, alternative formats, dietary requirements, or access to a quiet or private space. Please see our [Campus Accessibility page](/venue/accessibility/) for building, route, and room information.
 
 Participants are also welcome to provide a preferred name and pronouns for their conference badge. This will be optional.
 
@@ -28,7 +28,9 @@ If you need an adjustment or additional support, please contact the local organi
 
 ## Registration and participation
 
-Please see the [Bursaries page](/bursaries/) for financial support, and the [Registration page](/registration/) for registration categories, fees, and eligibility.
+[SPONSOR] is offering [NUMBER OF] bursaries of [AMOUNT] to support eligible early-career researchers attending CHR[YEAR]. Please see the [Bursaries page](/bursaries/) for eligibility criteria, application instructions, and key dates.
+
+Registration categories, confirmed fees, and eligibility information are available on the [Registration page](/registration/). Lunches and mid-morning and mid-afternoon refreshments are included in the registration fee. Information about any further financial support and participation arrangements will be published as details are confirmed.
 
 {{< todecide >}}Is online participation possible?{{< /todecide >}}
 
@@ -36,14 +38,15 @@ Please see the [Bursaries page](/bursaries/) for financial support, and the [Reg
 
 All participants are expected to follow the CHR[YEAR] [Code of Conduct](/code-of-conduct/). It explains the expected standards of behaviour and the routes available for reporting concerns.
 
-Concerns about discrimination, harassment, bullying, hate, or other inappropriate behaviour can be raised with the CHR[YEAR] organisers. [LINK: reporting service of the host] also allows students, staff, visitors, and members of the public to seek support or submit an anonymous report.
+Concerns about discrimination, harassment, bullying, hate, or other inappropriate behaviour can be raised with the CHR[YEAR] organisers. The [reporting service of the host]([URL]) also allows students, staff, visitors, and members of the public to seek support or submit an anonymous report.
 
 ## Guidance of the host
 
 CHR[YEAR] is informed by the current guidance and policies of [HOST]:
 
-- [LINK: equality, diversity and inclusion policy]
-- [LINK: dignity at work and study]
-- [LINK: inclusive meetings and events]
+- [Equality, Diversity and Inclusion strategy]([URL])
+- [Equality, Diversity and Inclusion policy]([URL])
+- [Dignity at Work and Study]([URL])
+- [Inclusive meetings and events guidance]([URL])
 
 This page will be updated as registration, venue, and programme arrangements are finalised.

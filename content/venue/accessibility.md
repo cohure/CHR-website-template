@@ -1,5 +1,5 @@
 ---
-title: "Accessibility"
+title: "Campus Accessibility"
 description: "Accessibility information for CHR[YEAR]"
 draft: true
 ---
@@ -14,5 +14,8 @@ We are happy to provide additional services and support where possible. If you h
 
 [HOST] provides information about accessible buildings, rooms, routes, parking, and related support:
 
-- [LINK: building and room accessibility]
-- [LINK: campus map]
+- [Building and room accessibility guidance]([URL])
+- [Detailed access guides]([URL])
+- [Campus interactive map]([URL])
+
+The access guides provide detailed information about access to individual buildings and facilities. Please check this page again nearer the conference for information about the specific CHR[YEAR] venues.

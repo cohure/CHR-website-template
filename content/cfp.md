@@ -9,11 +9,25 @@ draft: true
 1. Deadline for submissions: [DATE: submission deadline], 23:59:59 UTC-12 (Anywhere on Earth)
 2. Notification to authors: [DATE: notification]
 3. Bursary application deadline: [DATE: bursary deadline]
-4. Deadline for the final revised paper: [DATE: camera-ready deadline] (23:59:59 Anywhere on Earth)
+4. Deadline for the final revised paper: [DATE: final paper deadline] (23:59:59 Anywhere on Earth)
 5. Accepted-author registration deadline: [DATE: author registration deadline]
 6. Final programme published: [DATE: final programme]
 7. Pre-conference workshops: [DATE: workshops]
-8. Conference: [DATE]
+8. Conference: [DATE: conference]
+
+### Information for accepted authors
+
+Authors of accepted papers must submit their final revised version through [EasyChair](https://easychair.org/my/conference?conf=chr[YEAR]) by **[DATE: final paper deadline]**. Authors should read the reviewers' comments closely and address them carefully when revising their paper. The final paper will be published in the conference proceedings through the [Anthology of Computers and the Humanities](https://anthology.ach.org/). Further instructions for preparing and submitting final papers will follow.
+
+The presentation format stated in the acceptance notification may differ from the format originally requested. This affects only the conference presentation; the paper will appear in the proceedings in its original submission format.
+
+At least one author must register for the conference by **[DATE: author registration deadline]** and present the paper.
+
+{{< todecide >}}What happens to an accepted paper when no author has registered by the deadline (programme and proceedings)?{{< /todecide >}}
+
+{{< todecide >}}Can accepted papers, posters, lightning talks and workshops be presented remotely, and under which conditions?{{< /todecide >}}
+
+[SPONSOR] is offering [NUMBER OF] bursaries of [AMOUNT] to support eligible early-career researchers. The application deadline is **[DATE: bursary deadline]**; see the [Bursaries page](/bursaries/) for eligibility and application details.
 
 In recent years, the arts and humanities have seen a significant increase in the use of computational, statistical, and mathematical approaches. This kind of research is distinguished by its reliance on formal methods and the development of explicit, computational models – ranging from quantitative and statistical techniques to broader computational methods for processing and analysing data, as well as theoretical reflections on these approaches.
 
@@ -43,9 +57,11 @@ To gain further insight into paper topics, please also refer to the proceedings 
 
 ### Venue
 
-The [YEAR] edition of the Computational Humanities Research conference will be hosted by [HOST] in [LOCATION] on [DATE].
+The [YEAR] edition of the Computational Humanities Research conference will be hosted by [HOST] in [LOCATION], from [DATE].
 
-{{< todecide >}}Is online participation possible? Can papers, posters, lightning talks and workshops be presented remotely, and under which conditions?{{< /todecide >}}
+{{< todecide >}}Can accepted papers, posters, lightning talks and workshops be presented remotely, and under which conditions?{{< /todecide >}}
+
+{{< todecide >}}Is online participation possible?{{< /todecide >}}
 
 ### Submission types
 
@@ -100,16 +116,6 @@ Reviewers will be instructed to ignore any external identifiers and focus strict
 Emerging technologies are changing how some may conduct research. Authors are welcome to use any tool to conduct their research and prepare their papers, but they are responsible for ensuring that all content submitted is correct, sound, and original. 
 
 Authors who make use of generative and/or agentic AI in their research practice, such as for literature search, programming, and writing, are encouraged to add a reflection on their use of AI in their submission.
-
-### Information for accepted authors
-
-Authors of accepted papers must submit their final revised version through EasyChair by **[DATE: camera-ready deadline]**. Authors should read the reviewers' comments closely and address them carefully when revising their paper. The final paper will be published in the conference proceedings through the [Anthology of Computers and the Humanities](https://anthology.ach.org/).
-
-The presentation format stated in the acceptance notification may differ from the format originally requested. This affects only the conference presentation; the paper will appear in the proceedings in its original submission format.
-
-At least one author must register for the conference by **[DATE: author registration deadline]** and present the paper.
-
-{{< todecide >}}What happens to an accepted paper when no author has registered by the deadline (programme and proceedings)?{{< /todecide >}}
 
 ### Questions?
 

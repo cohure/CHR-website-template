@@ -1,6 +1,7 @@
 {{ define "main" }}
-<div class="section no-pad-bot{{ if .Site.Params.heroImage }} hero-banner{{ end }}" id="index-banner">
-  {{ with .Site.Params.heroImage }}<div class="hero-background" style="background-image: url('{{ . | relURL }}')"></div>{{ end }}
+<div class="section no-pad-bot hero-banner" id="index-banner">
+  <div class="hero-background"></div>
+  <div class="hero-overlay"></div>
   <div class="container hero-content">
     <h1 class="header conftitle center">{{.Title}}</h1>
   </div>

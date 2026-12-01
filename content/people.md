@@ -13,8 +13,11 @@ draft: true
 
 ### Local Organizers
 
-- [NAME] _([AFFILIATION])_
-- [NAME] _([AFFILIATION])_
+_All local organizers are affiliated with [HOST]._
+
+- [NAME]
+- [NAME]
+- [NAME]
 
 **Contact:** local[at]computational-humanities-research[dot]org
 

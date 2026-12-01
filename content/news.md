@@ -48,15 +48,48 @@ draft: true
     }
 </style>
 
-<!-- Copy this block for every announcement, newest first. -->
+<!-- One block per announcement, newest first. Remove the ones that are not out yet. Images are twice as wide as high. -->
 <div class="news">
     <div class="announce">
+        <a href="/bursaries/">
+            <img src="/images/announce/placeholder.svg" alt="[NUMBER OF] CHR[YEAR] Bursaries Available">
+        </a>
         <div class="content">
-            <h3>CHR[YEAR] will take place in [LOCATION]</h3>
+            <h3>[NUMBER OF] CHR[YEAR] Bursaries Available</h3>
             <p>
-                The [NUMBER] edition of the Computational Humanities Research conference will take place on [DATE].
+                [SPONSOR] is offering [NUMBER OF] bursaries of [AMOUNT] each to support eligible early-career researchers presenting at CHR[YEAR] in [LOCATION]. Applications close on [DATE: bursary deadline].
             </p>
-            <a class="link-button" href="/about/" aria-label="Read more about CHR[YEAR]">Read More</a>
+            <a class="link-button" href="/bursaries/" aria-label="Read about CHR[YEAR] bursaries and how to apply">
+                Read More
+            </a>
+        </div>
+    </div>
+    <div class="announce">
+        <a href="/keynotes/">
+            <img src="/images/announce/placeholder.svg" alt="Keynote Speakers Announced">
+        </a>
+        <div class="content">
+            <h3>Keynote Speakers Announced</h3>
+            <p>
+                We are delighted to announce the first keynote speakers for <strong>CHR[YEAR]</strong>: <strong>[NAME]</strong> ([AFFILIATION]) and <strong>[NAME]</strong> ([AFFILIATION]). Their work spans ...
+            </p>
+            <a class="link-button" href="/keynotes/" aria-label="Read more about the keynote speakers">
+                Read More
+            </a>
+        </div>
+    </div>
+    <div class="announce">
+        <a href="/cfp/">
+            <img src="/images/announce/placeholder.svg" alt="Call for Papers">
+        </a>
+        <div class="content">
+            <h3>Call for Papers</h3>
+            <p>
+                The Call for Papers for the Computational Humanities Research [YEAR] conference is now open. CHR[YEAR] continues its tradition of providing a dedicated platform for presenting computational work that bridges formal methods and traditional inquiry in the arts and humanities...
+            </p>
+            <a class="link-button" href="/cfp/" aria-label="Read the Call for Papers">
+                Read More
+            </a>
         </div>
     </div>
 </div>

@@ -1,5 +1,5 @@
 {{- /* Box linking to a page. Pages of this site that are missing or still a draft are left out. */ -}}
 {{- $url := .Get "url" -}}
-{{- if partial "page-exists.html" $url -}}
-<a href="{{ $url }}" class="banner"><h2>{{ .Get "title" }}</h2><div class="banner-footer"><div class="arrow" aria-hidden="true">→</div></div></a>
-{{- end -}}
+{{- if partial "page-exists.html" $url }}
+<a href="{{ $url }}" class="banner"{{ if not (hasPrefix $url "/") }} target="_blank" rel="noopener noreferrer"{{ end }}><h2>{{ .Get "title" }}</h2><div class="banner-footer"><div class="arrow" aria-hidden="true">→</div></div></a>
+{{ end -}}
